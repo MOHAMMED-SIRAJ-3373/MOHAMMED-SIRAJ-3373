@@ -21,8 +21,8 @@ Focusing on vulnerability risk analysis, digital forensics, machine learning for
 #### [VulnSense - AI-Assisted Vulnerability Risk Prioritization](https://github.com/MOHAMMED-SIRAJ-3373/VulnSense)
 Developed a machine learning platform for vulnerability severity classification using Decision Tree and Random Forest models trained on an 800-record dataset. Generates feature-importance reports to help security teams prioritize vulnerability remediation.
 
-#### Malicious URL Classification (LSTM / BiLSTM)
-Built deep learning models using LSTM and BiLSTM architectures to classify phishing, spam, and malware URLs across a dataset of 632,414 URL sequences. Evaluated performance using confusion matrices and classification reports.
+#### [Malicious URL Classification (LSTM)](https://github.com/MOHAMMED-SIRAJ-3373/malicious-url-detection-lstm)
+Built deep learning models using LSTM architecture to classify phishing, spam, and malware URLs across a dataset of 632,414 URL sequences. Evaluated performance using confusion matrices and classification reports.
 
 #### M57.biz Digital Forensics Investigation
 Conducted memory and disk evidence collection and timeline analysis on the M57.biz forensic case using Volatility, FTK, and Autopsy to reconstruct user and system activity.
