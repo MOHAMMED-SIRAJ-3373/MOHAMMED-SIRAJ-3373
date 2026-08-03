@@ -62,6 +62,6 @@ Python tool using Pandas to extract tabular data from PDF documents into formatt
 
 ---
 
-### GitHub Contribution Graph
+### GitHub Activity
 
-![Mohammed's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=MOHAMMED-SIRAJ-3373&theme=react-dark)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=MOHAMMED-SIRAJ-3373&theme=dark)
