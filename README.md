@@ -1,59 +1,130 @@
-# Mohammed Siraj
+<!-- HEADER SPEC BOX -->
+<div align="center">
+  <table width="100%">
+    <tr>
+      <td align="left" style="background-color: #0d1117; border: 1px solid #30363d; padding: 16px; border-radius: 8px;">
+        <h2 style="margin: 0; color: #58a6ff; font-family: monospace;">$ whoami // Mohammed Siraj</h2>
+        <p style="margin: 6px 0 0 0; color: #8b949e; font-family: sans-serif; font-size: 14px;">
+          BSc (Hons) Cybersecurity & Digital Forensics • Middlesex University Dubai
+        </p>
+        <p style="margin: 8px 0 0 0; font-size: 13px;">
+          📍 Dubai, UAE &nbsp;|&nbsp; 
+          <a href="https://www.linkedin.com/in/mohammed-siraj-905a70287/" style="color: #58a6ff;">LinkedIn</a> &nbsp;|&nbsp; 
+          <a href="mailto:afmij2005@hotmail.com" style="color: #58a6ff;">Contact</a>
+        </p>
+      </td>
+    </tr>
+  </table>
+</div>
 
-BSc (Hons) Cybersecurity & Digital Forensics graduate from **Middlesex University Dubai**, based in Dubai, UAE. 
+<br />
 
-Focusing on vulnerability risk analysis, digital forensics, machine learning for threat detection, and Python automation.
+<!-- CORE FOCUS & OVERVIEW -->
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top" style="border: 1px solid #30363d; padding: 14px; border-radius: 6px;">
+      <h4 style="margin-top: 0; color: #79c0ff;"><code>01.</code> Core Focus</h4>
+      <ul style="padding-left: 18px; margin-bottom: 0; font-size: 13px; color: #c9d1d9;">
+        <li>Vulnerability Risk Prioritization & ML Modeling</li>
+        <li>Memory & Disk Forensics (Volatility, FTK, Autopsy)</li>
+        <li>Network Packet Inspection & Security Audit</li>
+        <li>Full-Stack Web Development (HTML/CSS/JS/Python)</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top" style="border: 1px solid #30363d; padding: 14px; border-radius: 6px;">
+      <h4 style="margin-top: 0; color: #79c0ff;"><code>02.</code> Background</h4>
+      <ul style="padding-left: 18px; margin-bottom: 0; font-size: 13px; color: #c9d1d9;">
+        <li><strong>Degree</strong>: BSc Cybersecurity & Digital Forensics</li>
+        <li><strong>University</strong>: Middlesex University Dubai</li>
+        <li><strong>Role</strong>: Former IT Intern @ Eram Asacon Contracting</li>
+        <li><strong>Status</strong>: Security Analysis & Web Dev Roles</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-[LinkedIn Profile](https://www.linkedin.com/in/mohammed-siraj-905a70287/) • [Email Me](mailto:afmij2005@hotmail.com) • Dubai, UAE
+<br />
 
----
+<!-- TECHNICAL MATRIX -->
+<h3 style="color: #f0f6fc; font-family: monospace;"><code>03.</code> Technical Stack</h3>
 
-### About & Focus
+<p style="margin-bottom: 8px;">
+  <img src="https://img.shields.io/badge/Python-1f6feb?style=flat&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-1f6feb?style=flat&logo=javascript&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-1f6feb?style=flat&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1f6feb?style=flat&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bash-1f6feb?style=flat&logo=gnubash&logoColor=white" />
+</p>
 
-- 🎓 **Education**: BSc (Hons) Cybersecurity & Digital Forensics — *Middlesex University Dubai* (2023 – 2026).
-- 💼 **Experience**: Former Junior IT Intern at *Eram Asacon Contracting Co.* (IT operations, network setup, hardware/software troubleshooting).
-- 🔍 **Core Interests**: Threat Analysis, Memory & Disk Forensics, AI-Assisted Vulnerability Risk Prioritization, and Network Inspection.
+<p style="margin-bottom: 8px;">
+  <img src="https://img.shields.io/badge/Wireshark-238636?style=flat&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-238636?style=flat&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cisco-238636?style=flat&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/Volatility-238636?style=flat" />
+  <img src="https://img.shields.io/badge/FTK_Autopsy-238636?style=flat" />
+</p>
 
----
+<p>
+  <img src="https://img.shields.io/badge/TensorFlow-8957e5?style=flat&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-8957e5?style=flat&logo=scikit-learn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-8957e5?style=flat&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-8957e5?style=flat&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-8957e5?style=flat&logo=visualstudiocode&logoColor=white" />
+</p>
 
-### Key Projects
+<br />
 
-#### 🛡️ [VulnSense — AI-Assisted Vulnerability Risk Prioritization](https://github.com/MOHAMMED-SIRAJ-3373/VulnSense)
-Developed a machine learning platform for vulnerability severity classification using **Decision Tree** and **Random Forest** models trained on an 800-record dataset. Generates feature-importance reports to help security teams prioritize vulnerability remediation.
+<!-- FEATURED PROJECTS -->
+<h3 style="color: #f0f6fc; font-family: monospace;"><code>04.</code> Featured Engineering Work</h3>
 
-#### 🌐 Malicious URL Classification (LSTM / BiLSTM)
-Built deep learning models using **LSTM** and **BiLSTM** architectures to classify phishing, spam, and malware URLs across a dataset of **632,414 URL sequences**. Evaluated performance using confusion matrices and classification reports.
+<table width="100%">
+  <thead>
+    <tr align="left" style="background-color: #161b22; color: #8b949e; font-size: 12px;">
+      <th padding="8px">PROJECT</th>
+      <th>DESCRIPTION</th>
+      <th>STACK</th>
+      <th>LINK</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>VulnSense</code></td>
+      <td>AI-assisted vulnerability risk prioritization platform using Decision Trees & Random Forest.</td>
+      <td><code>Python</code> <code>ML</code></td>
+      <td><a href="https://github.com/MOHAMMED-SIRAJ-3373/VulnSense">Repo ↗</a></td>
+    </tr>
+    <tr>
+      <td><code>URL-Classifier</code></td>
+      <td>Malicious URL detection system using LSTM & BiLSTM models trained on 632K+ URL sequences.</td>
+      <td><code>Keras</code> <code>LSTM</code></td>
+      <td><code>Dataset/Model</code></td>
+    </tr>
+    <tr>
+      <td><code>M57-Forensics</code></td>
+      <td>Memory & disk forensic reconstruction using Volatility, FTK, and Autopsy artifact analysis.</td>
+      <td><code>Forensics</code></td>
+      <td><code>Case Study</code></td>
+    </tr>
+    <tr>
+      <td><code>pdf-converter</code></td>
+      <td>Automated PDF table extraction to structured Excel spreadsheets using Pandas dataframes.</td>
+      <td><code>Python</code> <code>Pandas</code></td>
+      <td><a href="https://github.com/MOHAMMED-SIRAJ-3373/pdf-to-excel-converter">Repo ↗</a></td>
+    </tr>
+    <tr>
+      <td><code>CST1340-Web</code></td>
+      <td>Responsive web application architecture developed for Middlesex University web technologies.</td>
+      <td><code>HTML</code> <code>CSS</code> <code>JS</code></td>
+      <td><a href="https://github.com/MOHAMMED-SIRAJ-3373/CST1340-Project">Repo ↗</a></td>
+    </tr>
+  </tbody>
+</table>
 
-#### 🔍 M57.biz Digital Forensics Investigation
-Conducted memory and disk evidence collection and timeline analysis on the M57.biz forensic case using **Volatility**, **FTK**, and **Autopsy** to reconstruct user and system activity.
+<br />
 
-#### 🐍 [pdf-to-excel-converter](https://github.com/MOHAMMED-SIRAJ-3373/pdf-to-excel-converter)
-Python tool using Pandas to extract tabular data from PDF documents into formatted Excel spreadsheets.
+<!-- ACTIVITY GRAPH -->
+<h3 style="color: #f0f6fc; font-family: monospace;"><code>05.</code> Activity & Commit Log</h3>
 
----
-
-### Technical Skills
-
-- **Cybersecurity & Forensics**: Volatility, FTK, Autopsy, Wireshark, Cisco Packet Tracer, Network Analysis, Vulnerability Assessment
-- **Machine Learning & Data**: Python, Scikit-Learn (Decision Trees, Random Forest), TensorFlow/Keras (LSTM, BiLSTM), Pandas
-- **Web & Tools**: HTML5, CSS3, JavaScript, Git, VS Code, Linux/Bash
-
----
-
-### Tech Badges
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-167DA4?style=flat-square&logo=wireshark&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
-
-### GitHub Overview
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=MOHAMMED-SIRAJ-3373&show_icons=true&theme=dark&hide_border=true&count_private=true" />
-  <img src="https://github-readme-stats.vercel.app/api?username=MOHAMMED-SIRAJ-3373&show_icons=true&theme=default&hide_border=true" alt="Mohammed's GitHub Stats" />
-</picture>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MOHAMMED-SIRAJ-3373&theme=github-compact" width="100%" alt="Activity Graph" />
+</p>
