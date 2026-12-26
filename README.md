@@ -1,10 +1,8 @@
 # Mohammed Siraj
 
-BSc (Hons) Cybersecurity & Digital Forensics graduate from Middlesex University Dubai, based in Dubai, UAE.
+Cybersecurity and digital forensics graduate based in Dubai, UAE, focusing on vulnerability risk analysis, machine learning for threat detection, and Python automation.
 
-Focusing on vulnerability risk analysis, digital forensics, machine learning for threat detection, and Python automation.
-
-[LinkedIn Profile](https://www.linkedin.com/in/mohammed-siraj-905a70287/) | [Email](mailto:afmij2005@hotmail.com) | Dubai, UAE
+[LinkedIn Profile](https://www.linkedin.com/in/mohammed-siraj-905a70287/) | [Email](mailto:afmij2005@hotmail.com)
 
 ---
 
@@ -32,7 +30,7 @@ Python tool using Pandas to extract tabular data from PDF documents into formatt
 
 ---
 
-### Tech Badges & Tools
+### Skills & Tools
 
 #### Programming & Web
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
